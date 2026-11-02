@@ -1,0 +1,32 @@
+protonvpn-meta-quest
+Copyright (c) 2026 VoxHash Technologies
+
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This repository is unofficial Meta Quest packaging for Proton VPN Android.
+It ships build/install scripts, Meta Quest patches, documentation, and an
+optional companion launcher (`quest-launcher/`, package
+`dev.voxhash.protonvpn.quest`) that starts the patched Proton VPN app via
+Android intents.
+
+---------------------------------------------------------------------------
+
+Upstream — Proton VPN for Android
+Copyright (c) 2019 Proton AG
+
+Source: https://github.com/ProtonVPN/android-app
+License: GNU General Public License v3.0 or later (source file notices;
+         repository LICENSE contains the full GPLv3 text)
+
+The Quest product builds produced by this project are modified versions of
+that upstream work and must be distributed under GPL-compatible terms.
+Patches under patches/ are contributions licensed GPL-3.0-or-later.
+
+---------------------------------------------------------------------------
+
+Trademarks / affiliation
+
+Proton, Proton VPN, and related marks are trademarks of Proton AG.
+Meta, Quest, and Horizon OS are trademarks of Meta Platforms, Inc.
+This project is not affiliated with, endorsed by, or sponsored by Proton AG
+or Meta Platforms, Inc.

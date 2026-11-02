@@ -4,6 +4,10 @@
 
 ### Added
 - `docs/sso-horizon.md` — SSO on Quest: Custom Tabs / WebView handoff, `protonvpn://…/sso/login` deep-link edge cases, PC assist; linked from usage, FAQ, troubleshooting, API, docs index
+- `NOTICE` — upstream Proton AG provenance, SPDX `GPL-3.0-or-later`, trademark / non-affiliation hygiene
+
+### Changed
+- Align README license badge and License section with GPL-3.0-or-later (matches ProtonVPN Android source notices); clarify LICENSE appendix; add SPDX header on quest-launcher `LaunchActivity`; FAQ license note
 
 ## 1.3.0 — 2026-10-04
 

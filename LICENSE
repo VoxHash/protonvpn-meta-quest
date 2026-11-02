@@ -677,8 +677,17 @@ Additional copyright for VoxHash Technologies Quest packaging
 (scripts/, quest-launcher/, docs/, patches/):
 
 Copyright (c) 2026 VoxHash Technologies
+SPDX-License-Identifier: GPL-3.0-or-later
 
-This packaging and the Meta Quest IsTvCheck patch are free software under
-the same GNU General Public License v3 (or later) terms as ProtonVPN above.
+This packaging, Meta Quest patches, and companion launcher are free software
+under the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version — the same terms Proton VPN Android uses in its source file notices.
+
+Upstream Proton VPN for Android remains Copyright (c) 2019 Proton AG; see
+NOTICE for provenance. Combined Quest builds are GPL-covered derivatives and
+must not be relicensed under a non-GPL-compatible license (e.g. MIT alone).
+
 Proton, Proton VPN, and related marks are trademarks of Proton AG.
+Meta, Quest, and Horizon OS are trademarks of Meta Platforms, Inc.
 This project is not affiliated with or endorsed by Proton AG or Meta Platforms.

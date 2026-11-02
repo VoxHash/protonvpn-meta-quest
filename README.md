@@ -1,11 +1,11 @@
 # Proton VPN for Meta Quest
 
-[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Meta%20Quest%203-lightgrey.svg)](#installation)
 [![Upstream](https://img.shields.io/badge/upstream-ProtonVPN%2Fandroid--app-6d4aff.svg)](https://github.com/ProtonVPN/android-app)
 [![CI](https://img.shields.io/github/actions/workflow/status/VoxHash/protonvpn-meta-quest/ci.yml?branch=main&label=CI)](https://github.com/VoxHash/protonvpn-meta-quest/actions)
 
-Unofficial Meta Quest packaging for **Proton’s official open-source Android VPN app** ([ProtonVPN/android-app](https://github.com/ProtonVPN/android-app), GPL-3.0). Quest has no Play Store Proton VPN listing; this project applies a small Meta Quest patch so the app opens the **phone email/password (and SSO) sign-in** flow — the same approach [Proton Pass](https://github.com/protonpass/android-pass) uses on Horizon OS (`proton.android.pass.quest`).
+Unofficial Meta Quest packaging for **Proton’s official open-source Android VPN app** ([ProtonVPN/android-app](https://github.com/ProtonVPN/android-app), GPL-3.0-or-later). Quest has no Play Store Proton VPN listing; this project applies a small Meta Quest patch so the app opens the **phone email/password (and SSO) sign-in** flow — the same approach [Proton Pass](https://github.com/protonpass/android-pass) uses on Horizon OS (`proton.android.pass.quest`).
 
 Not affiliated with Proton AG or Meta Platforms. Proton VPN is a trademark of Proton AG.
 
@@ -109,4 +109,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-GPL-3.0-or-later — same as [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app). See [LICENSE](LICENSE).
+**GPL-3.0-or-later** (`SPDX-License-Identifier: GPL-3.0-or-later`) for this packaging, patches, scripts, docs, and the Quest companion launcher — matching [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app) source headers (GPLv3 or later). The combined Quest build is a GPL derivative; it cannot be relicensed under MIT/Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

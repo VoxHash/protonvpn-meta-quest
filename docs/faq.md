@@ -9,5 +9,8 @@ Official Proton APK disables `MainActivity` and exposes a `RoutingActivity` alia
 **Same Proton account?**  
 Yes — email/password or SSO for your Proton VPN account.
 
+**What license is this under?**  
+GPL-3.0-or-later — same family as Proton VPN Android and Proton Pass. Packaging, patches, and the companion launcher stay GPL; you cannot relicense the combined Quest build as MIT/Apache. See [LICENSE](../LICENSE) and [NOTICE](../NOTICE).
+
 **Does SSO work on Quest?**  
 Partially. Email/password is the reliable path. Org SSO uses the same `LoginSsoActivity` as phone Android, but Custom Tabs / WebView IdP handoff and the `protonvpn://…/sso/login` deep-link return often fail or need Quest Link + keyboard assist. Details: [sso-horizon.md](sso-horizon.md).

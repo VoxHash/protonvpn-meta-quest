@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2026 VoxHash Technologies
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * Companion launcher for unofficial Proton VPN Meta Quest packaging.
+ * Not affiliated with Proton AG or Meta Platforms, Inc.
+ */
 package dev.voxhash.protonvpn.quest
 
 import android.content.ActivityNotFoundException
