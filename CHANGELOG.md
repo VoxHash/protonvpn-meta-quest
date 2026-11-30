@@ -8,6 +8,7 @@
 
 ### Changed
 - Align README license badge and License section with GPL-3.0-or-later (matches ProtonVPN Android source notices); clarify LICENSE appendix; add SPDX header on quest-launcher `LaunchActivity`; FAQ license note
+- Align quick-start / getting-started / examples with hardening + e2e flow; document `ANDROID_ADB_SERVER_PORT`, multi-device `adb -s`, and `resolve-android-sdk.sh` in README/configuration/CLI/troubleshooting; CONTRIBUTING → issue templates; ROADMAP Done refreshed
 
 ## 1.3.0 — 2026-10-04
 

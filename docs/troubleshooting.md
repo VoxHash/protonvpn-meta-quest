@@ -2,6 +2,8 @@
 
 | Symptom | Fix |
 | --- | --- |
+| `No Meta Quest device found` but `lsusb` shows Quest (`2833:5013`) | Another `adb` server already claimed the headset (USB busy). Probe ports or set `ANDROID_ADB_SERVER_PORT` to the daemon that lists `product:eureka` / `model:Quest_3`, then re-run scripts. Optional: `export QUEST_SERIAL=…`. |
+| Wrong phone targeted / install on SM_* | Multiple devices attached. Always use project scripts (`quest-device.sh` + `adb -s`); do not run bare `adb install`. |
 | Launch rejected / no panel (official APK) | Official Proton APK disables `MainActivity`; Horizon rejects the alias. Use `./scripts/install-quest.sh` (patched open-source build). |
 | Lands on `TvQrLoginActivity` | Sticky TV prefs or old TV launcher. Reinstall patched build; e2e asserts email UI. |
 | `Activity class ... MainActivity does not exist` | Unpatched APK (`enabled=false`). Rebuild with Quest patch. |

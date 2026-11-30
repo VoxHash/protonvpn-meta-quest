@@ -13,8 +13,10 @@
 | `scripts/build-from-source.sh` | Apply Quest patches + `assembleProductionVanillaQuestDebug` |
 | `scripts/apply-quest-patch.sh` | Apply auth + Quest product-flavor patches |
 | `scripts/proton-pkg.sh` | Resolve `ch.protonvpn.android.quest` (or legacy) package id |
+| `scripts/fetch-android-app.sh` | Clone/update ProtonVPN/android-app for from-source builds |
+| `scripts/resolve-android-sdk.sh` | Pick a writable Android SDK (`~/Android/Sdk` over non-writable `/opt/android-sdk`) |
 | `scripts/build-quest-launcher.sh` | Build companion library APK |
 | `scripts/install-quest-launcher.sh` | Install companion |
 | `scripts/download-official-apk.sh` | Download Proton GitHub release APK (TV/QR only) |
 | `scripts/verify-apk.sh` | Verify official APK signing certificate |
-| `scripts/quest-device.sh` | Resolve Quest ADB serial |
+| `scripts/quest-device.sh` | Resolve Quest ADB serial (prefers USB Quest 3 / `eureka`; always use with `adb -s`) |

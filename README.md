@@ -90,9 +90,11 @@ Quest adaptation (modeled on Proton Pass `quest` flavor):
 
 | Variable / flag | Meaning |
 | --- | --- |
-| `QUEST_SERIAL` | Force ADB serial (otherwise auto-detects `eureka` / Quest 3) |
+| `QUEST_SERIAL` | Force ADB serial (otherwise `scripts/quest-device.sh` prefers USB Quest 3 / `eureka`) |
+| `ANDROID_ADB_SERVER_PORT` | ADB server port if the Quest is owned by a non-default daemon (default `5037`) |
 | `JAVA_HOME` | JDK 17 for from-source / launcher builds (default `~/.local/jvm/jdk-17.0.20.1+1`) |
-| `ANDROID_HOME` | Android SDK root (default `~/Android/Sdk`) |
+| `ANDROID_HOME` | Android SDK root; build scripts use `scripts/resolve-android-sdk.sh` so a writable `~/Android/Sdk` wins over non-writable `/opt/android-sdk` |
+| `PROTON_PKG` | Override package id (default prefers `ch.protonvpn.android.quest`) |
 
 ## Examples
 
