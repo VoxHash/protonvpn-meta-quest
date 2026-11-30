@@ -50,14 +50,34 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+      # Prefer the runner's preinstalled SDK. Avoid android-actions/setup-android@v3
+      # (it still tries to install the removed `tools` package and fails).
+      - name: Configure Android SDK paths
+        run: |
+          set -euo pipefail
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          test -d "$SDK"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          {
+            echo "$SDK/cmdline-tools/latest/bin"
+            echo "$SDK/cmdline-tools/16.0/bin"
+            echo "$SDK/platform-tools"
+          } >> "$GITHUB_PATH"
 
       - name: Install platform, build-tools, NDK, CMake
         run: |
           set -euo pipefail
           # Pins match ProtonVPN android-app AndroidConfig (compileSdk 36, NDK 28.1.13356709).
-          sdkmanager --install \
+          SDKMANAGER="$(command -v sdkmanager || true)"
+          if [[ -z "$SDKMANAGER" ]]; then
+            for d in "$ANDROID_HOME/cmdline-tools/latest/bin" "$ANDROID_HOME/cmdline-tools/"*/bin; do
+              [[ -x "$d/sdkmanager" ]] && SDKMANAGER="$d/sdkmanager" && break
+            done
+          fi
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" --install \
             "platforms;android-36" \
             "build-tools;35.0.0" \
             "ndk;28.1.13356709" \

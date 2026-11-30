@@ -3,7 +3,7 @@
 ## Unreleased
 
 ### Added
-- CI `quest-apk` job — optional assemble/upload of `productionVanillaQuestDebug` (`workflow_dispatch` + `v*` tags); `docs/ci-apk.md`
+- CI `quest-apk` job — optional assemble/upload of `productionVanillaQuestDebug` (`workflow_dispatch` + `v*` tags); uses runner SDK (avoids broken `setup-android@v3` `tools` package); `docs/ci-apk.md`
 - `docs/upstream-istvcheck.md` — what to upstream for ProtonVPN `IsTvCheck` Quest carve-out vs keep in packaging patches; linked from CONTRIBUTING / docs index / README
 - `docs/install-demo.md` + `docs/assets/install-demo.gif` — Quest 3 capture: detect → sideload → email UI → `configure-quest-hardening.sh` → kill-switch/boot e2e PASS; `scripts/render-install-demo.sh`
 - `docs/sso-horizon.md` — SSO on Quest: Custom Tabs / WebView handoff, `protonvpn://…/sso/login` deep-link edge cases, PC assist; linked from usage, FAQ, troubleshooting, API, docs index

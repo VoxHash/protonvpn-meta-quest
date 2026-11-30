@@ -17,7 +17,7 @@ Job: `quest-apk` in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). R
 ## What CI installs
 
 - JDK **17** (Temurin)
-- Android SDK platform **36**, build-tools **35.0.0**, NDK **28.1.13356709**, CMake **3.22.1** (matches ProtonVPN `AndroidConfig`)
+- GitHub runner Android SDK (`ANDROID_HOME`, typically `/usr/local/lib/android/sdk`) plus platform **36**, build-tools **35.0.0**, NDK **28.1.13356709**, CMake **3.22.1** (matches ProtonVPN `AndroidConfig`)
 - `ninja-build`, `swig` for native paths
 - Shallow clone of [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app) via `scripts/fetch-android-app.sh`, then `scripts/build-from-source.sh`
 
