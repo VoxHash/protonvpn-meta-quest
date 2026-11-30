@@ -112,7 +112,17 @@ jobs:
             grep -q '^org.gradle.jvmargs=' android-app/gradle.properties || \
               echo 'org.gradle.jvmargs=-Xmx3584m -XX:MaxMetaspaceSize=512m -Dfile.encoding=UTF-8' >> android-app/gradle.properties
           fi
-          ./scripts/build-from-source.sh | tee /tmp/build-from-source.log
+          # Maven Central occasionally 429s cold CI resolves; retry with backoff.
+          ok=0
+          for attempt in 1 2 3 4 5; do
+            if ./scripts/build-from-source.sh 2>&1 | tee /tmp/build-from-source.log; then
+              ok=1
+              break
+            fi
+            echo "Assemble attempt ${attempt}/5 failed; sleeping before retry (Maven 429 / transient)..."
+            sleep $((attempt * 90))
+          done
+          [[ "$ok" -eq 1 ]]
           APK="$(find android-app/app/build/outputs/apk -path '*quest*' -name '*.apk' | head -1)"
           test -n "$APK" && test -f "$APK"
           mkdir -p dist

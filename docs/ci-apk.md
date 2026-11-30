@@ -31,4 +31,6 @@ Job: `quest-apk` in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). R
 
 - First run is slow (SDK + Gradle + ~90–100 MiB APK). Gradle cache keys on Quest patches/scripts.
 - Heap is capped for GitHub-hosted runners (`~3.5 GiB`); local builds may still use upstream `-Xmx6g`.
+- Assemble retries up to 5 times with backoff when Maven Central returns **429 Too Many Requests**.
 - Failures here do **not** block the `scripts` CI badge path used on every PR.
+- Upstream tree is pinned in [`UPSTREAM_PIN`](../UPSTREAM_PIN); re-roll Quest patches before moving the pin.
