@@ -39,6 +39,8 @@ Arm reboot auto-connect + kill switch:
 ./scripts/e2e-kill-switch.sh && ./scripts/e2e-boot-autoconnect.sh
 ```
 
+Visual walkthrough (Quest 3 CLI/e2e capture): [docs/install-demo.md](docs/install-demo.md). Upstream `IsTvCheck` carve-out notes: [docs/upstream-istvcheck.md](docs/upstream-istvcheck.md).
+
 ## Installation
 
 ### One-shot (recommended — patched open-source build)

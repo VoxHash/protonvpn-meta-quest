@@ -1,0 +1,4 @@
+$ ./scripts/launch-quest.sh && ./scripts/e2e-quest.sh
+Launched ch.protonvpn.android.quest/.../MainActivity
+STATE=phone_main  (email path — not TvQrLoginActivity)
+e2e-quest: PASS

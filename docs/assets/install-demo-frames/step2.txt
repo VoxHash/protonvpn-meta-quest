@@ -1,0 +1,6 @@
+$ ./scripts/install-quest.sh
+# Builds productionVanillaQuestDebug + installs ch.protonvpn.android.quest
+# (already installed on this Quest 3 — skipping full rebuild for demo)
+Installing on Quest (2G0YC5ZGB6031R): ...quest-debug.apk
+Success
+Launching Proton VPN phone / email login UI ...

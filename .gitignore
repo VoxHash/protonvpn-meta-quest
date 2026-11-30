@@ -22,3 +22,8 @@ quest-launcher/**/build/
 
 # Built packages (attach via GitHub Releases instead)
 *.apk
+
+# Install-demo regen scratch (keep step*.txt + frame-*.png + GIF)
+docs/assets/install-demo-frames/caption-*.txt
+docs/assets/install-demo-frames/*-raw.txt
+docs/assets/install-demo-frames/frame-.png

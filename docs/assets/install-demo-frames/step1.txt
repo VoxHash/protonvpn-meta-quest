@@ -1,0 +1,8 @@
+$ ANDROID_ADB_SERVER_PORT=5055 ./scripts/quest-device.sh
+2G0YC5ZGB6031R
+
+$ adb -s 2G0YC5ZGB6031R shell getprop ro.product.model
+Quest 3
+
+$ adb -s 2G0YC5ZGB6031R shell pm path ch.protonvpn.android.quest
+package:/data/app/~~pGQSQnCsSQwPGU2xXdqRnQ==/ch.protonvpn.android.quest-AhrircYl2e7NfPLgCvTz1w==/base.apk

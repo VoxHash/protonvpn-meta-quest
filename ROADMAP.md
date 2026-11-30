@@ -17,18 +17,17 @@ Unofficial Meta Quest packaging for Proton VPN Android (GPL). Keep milestones sm
 - SSO on Horizon docs — browser handoff / `protonvpn://…/sso/login` deep-link edge cases; email path preferred; PC assist when IdP stalls (`docs/sso-horizon.md`)
 - Contributor UX — CONTRIBUTING points at `.github/ISSUE_TEMPLATE/` (Quest device, adb serial, flavor/APK)
 - Ops docs — multi-`adb` server / `ANDROID_ADB_SERVER_PORT`, writable SDK resolver, hardening quick-start aligned with README
+- Upstream notes — `docs/upstream-istvcheck.md` (what to upstream for `IsTvCheck` vs keep patched); linked from CONTRIBUTING
+- Install demo — `docs/install-demo.md` + `docs/assets/install-demo.gif` (Quest 3 CLI/e2e capture: sideload → email UI → hardening)
 
 ## Next
 
-1. **Upstream notes** — short CONTRIBUTING/docs blurb for ProtonVPN `IsTvCheck` Quest carve-out (what to upstream vs keep patched)
-2. **Install demo** — short GIF or linked video: sideload → email login → `configure-quest-hardening.sh`
-3. **F-Droid honesty** — note that this is GPL sideload packaging, not an F-Droid listing (unless/until one exists)
-4. **CI APK artifacts** — optional upload of Quest APK when CI can assemble (heavy; needs SDK + JDK 17 cache; local release assets remain the primary download path)
-5. **Community link** — Matrix/Discord only when a real channel exists (no placeholder invite)
+1. **F-Droid honesty** — note that this is GPL sideload packaging, not an F-Droid listing (unless/until one exists)
+2. **CI APK artifacts** — optional upload of Quest APK when CI can assemble (heavy; needs SDK + JDK 17 cache; local release assets remain the primary download path)
+3. **Community link** — Matrix/Discord only when a real channel exists (no placeholder invite)
 
 ## Out of scope (for now)
 
 - Play Store / App Lab distribution
 - Closed-source or non-GPL VPN cores
 - Full upstream product ownership (this stays a packaging + Quest patch project)
-- Device-farm e2e in GitHub Actions (no Quest farm access; keep local `e2e-*.sh`)

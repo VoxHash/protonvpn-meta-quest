@@ -1,0 +1,17 @@
+$ ./scripts/e2e-kill-switch.sh && ./scripts/e2e-boot-autoconnect.sh
+    UIDs: 20188-99999
+  
+  Update logs:
+vpn_uid=unknown
+nc_out=nc: connect: Permission denied
+nc_ec=1
+PASS: Always-on lockdown armed; Lockdown filtering rules active; outbound TCP blocked while tunnel down.
+Artifacts: /run/media/raider/Gaming_Images/Business/VoxHash/Others/Proton/protonvpn-meta-quest/downloads/e2e-killswitch-20261130-021756
+	at android.os.Binder.shellCommand(Binder.java:1093)
+	at android.os.Binder.onTransact(Binder.java:913)
+	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:5422)
+	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2787)
+	at android.os.Binder.execTransactInternal(Binder.java:1369)
+	at android.os.Binder.execTransact(Binder.java:1300)
+PASS: boot receiver + always-on + lockdown armed (confirm tunnel after a real Quest reboot).
+Artifacts: /run/media/raider/Gaming_Images/Business/VoxHash/Others/Proton/protonvpn-meta-quest/downloads/e2e-boot-20261130-021826

@@ -1,0 +1,21 @@
+$ ./scripts/configure-quest-hardening.sh
+always_on_vpn_lockdown=1
+Updated local_user_settings tvAutoConnectOnBoot=true lanConnections=false
+Waiting for app to enable AutoConnectBootReceiver ...
+AutoConnectBootReceiver enabled
+    Active package name: ch.protonvpn.android.quest
+Lockdown filtering rules: ARMED
+  Lockdown filtering rules:
+    UIDs: 1-10186
+    UIDs: 10188-20186
+    UIDs: 20188-99999
+  
+  Update logs:
+
+Done.
+- Kill switch: Android Always-on VPN + lockdown (blocks all traffic when tunnel is down)
+- Boot: AutoConnectBootReceiver + Always-on system restart → preferred/quick-connect profile
+- Set preferred profile in Proton VPN (Default connection / Quick connect) while logged in
+
+Verify: ./scripts/e2e-kill-switch.sh && ./scripts/e2e-boot-autoconnect.sh
+Real reboot: ./scripts/e2e-real-reboot.sh  (wear the headset after reboot)

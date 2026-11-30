@@ -3,13 +3,14 @@
 ## Unreleased
 
 ### Added
+- `docs/upstream-istvcheck.md` — what to upstream for ProtonVPN `IsTvCheck` Quest carve-out vs keep in packaging patches; linked from CONTRIBUTING / docs index / README
+- `docs/install-demo.md` + `docs/assets/install-demo.gif` — Quest 3 capture: detect → sideload → email UI → `configure-quest-hardening.sh` → kill-switch/boot e2e PASS; `scripts/render-install-demo.sh`
 - `docs/sso-horizon.md` — SSO on Quest: Custom Tabs / WebView handoff, `protonvpn://…/sso/login` deep-link edge cases, PC assist; linked from usage, FAQ, troubleshooting, API, docs index
 - `NOTICE` — upstream Proton AG provenance, SPDX `GPL-3.0-or-later`, trademark / non-affiliation hygiene
 
 ### Changed
 - Align README license badge and License section with GPL-3.0-or-later (matches ProtonVPN Android source notices); clarify LICENSE appendix; add SPDX header on quest-launcher `LaunchActivity`; FAQ license note
-- Align quick-start / getting-started / examples with hardening + e2e flow; document `ANDROID_ADB_SERVER_PORT`, multi-device `adb -s`, and `resolve-android-sdk.sh` in README/configuration/CLI/troubleshooting; CONTRIBUTING → issue templates; ROADMAP Done refreshed
-
+- Align quick-start / getting-started / examples with hardening + e2e flow; document `ANDROID_ADB_SERVER_PORT`, multi-device `adb -s`, and `resolve-android-sdk.sh` in README/configuration/CLI/troubleshooting; CONTRIBUTING → issue templates; ROADMAP Done refreshed (upstream notes + install demo)
 ## 1.3.0 — 2026-10-04
 
 ### Added

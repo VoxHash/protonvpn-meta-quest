@@ -20,3 +20,4 @@
 | `scripts/download-official-apk.sh` | Download Proton GitHub release APK (TV/QR only) |
 | `scripts/verify-apk.sh` | Verify official APK signing certificate |
 | `scripts/quest-device.sh` | Resolve Quest ADB serial (prefers USB Quest 3 / `eureka`; always use with `adb -s`) |
+| `scripts/render-install-demo.sh` | Rebuild `docs/assets/install-demo.gif` from `docs/assets/install-demo-frames/step*.txt` |
