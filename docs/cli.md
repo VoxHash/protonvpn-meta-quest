@@ -13,7 +13,7 @@
 | `scripts/build-from-source.sh` | Apply Quest patches + `assembleProductionVanillaQuestDebug` |
 | `scripts/apply-quest-patch.sh` | Apply auth + Quest product-flavor patches |
 | `scripts/proton-pkg.sh` | Resolve `ch.protonvpn.android.quest` (or legacy) package id |
-| `scripts/fetch-android-app.sh` | Clone/update ProtonVPN/android-app for from-source builds |
+| `scripts/fetch-android-app.sh` | Shallow-fetch ProtonVPN/android-app at `UPSTREAM_PIN` (or `PROTONVPN_ANDROID_APP_REF`) + apply Quest patches |
 | `scripts/resolve-android-sdk.sh` | Pick a writable Android SDK (`~/Android/Sdk` over non-writable `/opt/android-sdk`) |
 | `scripts/build-quest-launcher.sh` | Build companion library APK |
 | `scripts/install-quest-launcher.sh` | Install companion |

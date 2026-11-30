@@ -19,7 +19,7 @@ Job: `quest-apk` in [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). R
 - JDK **17** (Temurin)
 - GitHub runner Android SDK (`ANDROID_HOME`, typically `/usr/local/lib/android/sdk`) plus platform **36**, build-tools **35.0.0**, NDK **28.1.13356709**, CMake **3.22.1** (matches ProtonVPN `AndroidConfig`)
 - `ninja-build`, `swig` for native paths
-- Shallow clone of [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app) via `scripts/fetch-android-app.sh`, then `scripts/build-from-source.sh`
+- Shallow fetch of [ProtonVPN/android-app](https://github.com/ProtonVPN/android-app) at [`UPSTREAM_PIN`](../UPSTREAM_PIN) via `scripts/fetch-android-app.sh`, then `scripts/build-from-source.sh` (override with `PROTONVPN_ANDROID_APP_REF` when re-rolling patches)
 
 ## Download an artifact
 
