@@ -23,6 +23,8 @@ Not affiliated with Proton AG or Meta Platforms. Proton VPN is a trademark of Pr
 
 ## Quick start
 
+![Install demo: detect Quest → sideload → email login → hardening → e2e PASS](docs/assets/install-demo.gif)
+
 ```bash
 # Developer Mode enabled on Quest; adb devices shows Quest 3
 # Requires JDK 17 + Android SDK (see Configuration)
@@ -39,7 +41,7 @@ Arm reboot auto-connect + kill switch:
 ./scripts/e2e-kill-switch.sh && ./scripts/e2e-boot-autoconnect.sh
 ```
 
-Visual walkthrough (Quest 3 CLI/e2e capture): [docs/install-demo.md](docs/install-demo.md). Upstream `IsTvCheck` carve-out notes: [docs/upstream-istvcheck.md](docs/upstream-istvcheck.md).
+Full install-demo notes: [docs/install-demo.md](docs/install-demo.md). Optional CI APK artifacts: [docs/ci-apk.md](docs/ci-apk.md). Upstream `IsTvCheck` carve-out: [docs/upstream-istvcheck.md](docs/upstream-istvcheck.md).
 
 ## Installation
 

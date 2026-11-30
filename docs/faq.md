@@ -14,3 +14,6 @@ GPL-3.0-or-later — same family as Proton VPN Android and Proton Pass. Packagin
 
 **Does SSO work on Quest?**  
 Partially. Email/password is the reliable path. Org SSO uses the same `LoginSsoActivity` as phone Android, but Custom Tabs / WebView IdP handoff and the `protonvpn://…/sso/login` deep-link return often fail or need Quest Link + keyboard assist. Details: [sso-horizon.md](sso-horizon.md).
+
+**Can I download a CI-built Quest APK?**  
+Yes, optionally — run the **CI** workflow manually (or push a `v*` tag) and download the `ProtonVPN-quest-debug` artifact. Local `./scripts/install-quest.sh` and GitHub Releases stay the supported primary path. Details: [ci-apk.md](ci-apk.md).

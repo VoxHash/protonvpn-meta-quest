@@ -19,6 +19,8 @@ Or install a prebuilt patched APK:
 ./scripts/install-quest.sh path/to/ProtonVPN-quest-debug.apk
 ```
 
+Optional: download a CI-built `ProtonVPN-quest-debug.apk` from a workflow artifact ([ci-apk.md](ci-apk.md)). **GitHub Releases / local `./scripts/install-quest.sh` remain the primary path.**
+
 Quest flavor debug builds install as `ch.protonvpn.android.quest` and are **not** signed with Proton’s release key (expected for Quest sideload).
 
 ## Quest companion launcher

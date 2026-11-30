@@ -18,12 +18,13 @@ Unofficial Meta Quest packaging for Proton VPN Android (GPL). Keep milestones sm
 - Contributor UX — CONTRIBUTING points at `.github/ISSUE_TEMPLATE/` (Quest device, adb serial, flavor/APK)
 - Ops docs — multi-`adb` server / `ANDROID_ADB_SERVER_PORT`, writable SDK resolver, hardening quick-start aligned with README
 - Upstream notes — `docs/upstream-istvcheck.md` (what to upstream for `IsTvCheck` vs keep patched); linked from CONTRIBUTING
-- Install demo — `docs/install-demo.md` + `docs/assets/install-demo.gif` (Quest 3 CLI/e2e capture: sideload → email UI → hardening)
+- Install demo — `docs/install-demo.md` + `docs/assets/install-demo.gif` (Quest 3 CLI/e2e capture: sideload → email UI → hardening); GIF embedded in README Quick start
+- CI APK artifacts — optional `quest-apk` job (`workflow_dispatch` + `v*` tags): JDK 17 + SDK/NDK assemble `productionVanillaQuestDebug`, upload `ProtonVPN-quest-debug` (14d); Releases remain primary (`docs/ci-apk.md`)
 
 ## Next
 
 1. **F-Droid honesty** — note that this is GPL sideload packaging, not an F-Droid listing (unless/until one exists)
-2. **CI APK artifacts** — optional upload of Quest APK when CI can assemble (heavy; needs SDK + JDK 17 cache; local release assets remain the primary download path)
+2. **Use demo (privacy-safe)** — short GIF of post-login connect / kill-switch **without** account email, usernames, or other personal identifiers (CLI/dumpsys or redacted UI only; Horizon `screencap` often black — same capture style as install-demo). Deferred until a capture path that cannot leak the linked Proton account is locked.
 3. **Community link** — Matrix/Discord only when a real channel exists (no placeholder invite)
 
 ## Out of scope (for now)

@@ -4,6 +4,7 @@
 - [Quick start](quick-start.md)
 - [Install demo (GIF)](install-demo.md) — sideload → email login → hardening (Quest 3)
 - [Installation](installation.md)
+- [CI Quest APK artifacts](ci-apk.md) — optional Actions assemble + upload
 - [Configuration](configuration.md)
 - [Usage](usage.md)
 - [SSO on Horizon](sso-horizon.md) (browser handoff / deep-link edge cases)
