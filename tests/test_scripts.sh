@@ -26,4 +26,8 @@ test -s "$ROOT/UPSTREAM_PIN"
 PIN="$(tr -d '[:space:]' <"$ROOT/UPSTREAM_PIN" | grep -E '^[0-9a-f]{40}$' | head -1)"
 test -n "$PIN"
 grep -q "$PIN" "$ROOT/scripts/fetch-android-app.sh"
+test -s "$ROOT/UPSTREAM_VERSION_NAME"
+VER="$(tr -d '[:space:]' <"$ROOT/UPSTREAM_VERSION_NAME")"
+[[ "$VER" =~ ^[0-9]+\.[0-9]+ ]]
+grep -q 'OVERRIDE_VERSION_NAME' "$ROOT/.github/workflows/ci.yml"
 echo "OK: script syntax + phone/email + Quest flavor patches + SSO Horizon + CI APK + README install-demo GIF + UPSTREAM_PIN"

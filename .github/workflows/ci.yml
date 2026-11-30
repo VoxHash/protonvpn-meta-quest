@@ -104,6 +104,9 @@ jobs:
           export ANDROID_HOME="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/.android/sdk}}"
           export ANDROID_SDK_ROOT="$ANDROID_HOME"
           export PATH="${JAVA_HOME}/bin:${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:${PATH}"
+          # Shallow pin has no version tags; ProtonVPN GitFullVersionNameSource needs this.
+          export OVERRIDE_VERSION_NAME="$(tr -d '[:space:]' < UPSTREAM_VERSION_NAME)"
+          echo "OVERRIDE_VERSION_NAME=$OVERRIDE_VERSION_NAME"
           ./scripts/fetch-android-app.sh
           # Upstream defaults to -Xmx6g; GitHub-hosted runners have ~7 GiB total RAM.
           if [[ -f android-app/gradle.properties ]]; then
